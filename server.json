@@ -1,8 +1,8 @@
 {
   "url": "https://api.vachanpay.org",
-  "version": 1798625934,
-  "issued_at": 1798625934,
-  "expires_at": 1798712334,
-  "updated": "2026-12-30T10:18:54Z",
-  "sig": "qrLu3NrWtwp6bQ9ApDCetjFBH0W1ne9jj/xEx6K8dpsIYdIWIyNfOtRMVizyab48s2Rh9qmWeGd1V4gjEpXqCw=="
+  "version": 1798652225,
+  "issued_at": 1798652225,
+  "expires_at": 1798738625,
+  "updated": "2026-12-30T17:37:05Z",
+  "sig": "PEm2iip+/h5w364KHCGLMxAMUHobbTAMkFYzOvseREyp5h2k+EwvhnX3aJnD/jMGltHliG2cDB4jxzTgzt0lBA=="
 }

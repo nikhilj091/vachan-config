@@ -1,4 +1,8 @@
 {
-  "url": "https://diff-remarkable-interact-schedules.trycloudflare.com",
-  "updated": "2026-12-28T19:04:19Z"
+  "url": "https://api.vachanpay.org",
+  "version": 1798625934,
+  "issued_at": 1798625934,
+  "expires_at": 1798712334,
+  "updated": "2026-12-30T10:18:54Z",
+  "sig": "qrLu3NrWtwp6bQ9ApDCetjFBH0W1ne9jj/xEx6K8dpsIYdIWIyNfOtRMVizyab48s2Rh9qmWeGd1V4gjEpXqCw=="
 }
